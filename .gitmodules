@@ -1,0 +1,3 @@
+[submodule "mac-libfuse"]
+	path = mac-libfuse
+	url = https://github.com/macfuse/library.git
